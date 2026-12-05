@@ -1,0 +1,16 @@
+{
+  "name": "Portal Warga Perum Denanyar Indah",
+  "short_name": "Denanyar Indah",
+  "description": "Sistem Informasi & Layanan Warga Perum Denanyar Indah, Jombang",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#047857",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}
